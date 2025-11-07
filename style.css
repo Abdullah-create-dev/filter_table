@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(15, 204, 141);
+  color: #fff;
+  margin: 0;
+  padding: 40px;
+}
+
+h2 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+#searchBox {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#myBtnContainer {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #1976d2; /* medium blue */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 15px;
+  margin: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0b5ed7; /* darker on hover */
+}
+
+.btn.active {
+  background-color: #fff;
+  color: #0d47a1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  color: #000;
+  border-radius: 5px;
+  overflow: hidden;
+  display: none;
+}
+
+th {
+  background-color: #1565c0;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+tr.hide {
+  display: none;
+}

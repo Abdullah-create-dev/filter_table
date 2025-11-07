@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>Filter Table (Black Theme)</h2> <input type="text" id="searchBox" placeholder="Type to search..."
+        oninput="searchFilter()">
+    <div id="myBtnContainer"> <button class="btn active" onclick="filterTable('all', this)">Show All</button> <button
+            class="btn" onclick="filterTable('cars', this)">Cars</button> <button class="btn"
+            onclick="filterTable('animals', this)">Animals</button> <button class="btn"
+            onclick="filterTable('fruits', this)">Fruits</button> <button class="btn"
+            onclick="filterTable('colors', this)">Colors</button> </div>
+    <table id="myTable">
+        <thead>
+            <tr>
+                <th>Item Name</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="cars">
+                <td>Bmw</td>
+                <td>Cars</td>
+            </tr>
+            <tr class="fruits colors">
+                <td>Orange</td>
+                <td>Fruits, Colors</td>
+            </tr>
+            <tr class="cars">
+                <td>Volvo</td>
+                <td>Cars</td>
+            </tr>
+            <tr class="colors">
+                <td>Red</td>
+                <td>Colors</td>
+            </tr>
+            <tr class="cars">
+                <td>Ford</td>
+                <td>Cars</td>
+            </tr>
+            <tr class="colors">
+                <td>Blue</td>
+                <td>Colors</td>
+            </tr>
+            <tr class="animals">
+                <td>Cat</td>
+                <td>Animals</td>
+            </tr>
+            <tr class="animals">
+                <td>Dog</td>
+                <td>Animals</td>
+            </tr>
+            <tr class="fruits">
+                <td>Melon</td>
+                <td>Fruits</td>
+            </tr>
+            <tr class="fruits animals">
+                <td>Kiwi</td>
+                <td>Fruits, Animals</td>
+            </tr>
+            <tr class="fruits">
+                <td>Banana</td>
+                <td>Fruits</td>
+            </tr>
+            <tr class="fruits">
+                <td>Lemon</td>
+                <td>Fruits</td>
+            </tr>
+            <tr class="animals">
+                <td>Cow</td>
+                <td>Animals</td>
+            </tr>
+            <tr class="fruits">
+                <td>Apple</td>
+                <td>Fruits</td>
+            </tr>
+            <tr class="animals">
+                <td>Horse</td>
+                <td>Animals</td>
+            </tr>
+            <tr class="cars">
+                <td>Toyota</td>
+                <td>Cars</td>
+            </tr>
+            <tr class="colors">
+                <td>Yellow</td>
+                <td>Colors</td>
+            </tr>
+            <tr class="colors">
+                <td>Green</td>
+                <td>Colors</td>
+            </tr>
+            <tr class="fruits">
+                <td>Pineapple</td>
+                <td>Fruits</td>
+            </tr>
+            <tr class="animals">
+                <td>Rabbit</td>
+                <td>Animals</td>
+            </tr>
+        </tbody>
+    </table>
+    <script src="app.js"></script>
+</body>
+
+</html>
